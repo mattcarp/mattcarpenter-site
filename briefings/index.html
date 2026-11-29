@@ -37,6 +37,17 @@
   <div class="empty" id="empty" hidden>Nothing under that source.</div>
 
   <!-- ENTRIES -->
+<article class="briefing" id="b-202611290902">
+  <p class="meta"><time datetime="2026-11-29T09:02+0100">2026-11-29 · 09:02 CET</time><span class="source">Daily Hank Briefing</span></p>
+  <h2 class="headline">Hank&#x27;s live router flips to cloud_first for every chat turn</h2>
+  <div class="body">
+    <p>Malta: sunny spells, 61°F (16°C), feels like 49°F (9°C), 35 km/h north wind, high 62°F (17°C). Ferry quiet.</p>
+    <p>Main moved three times since yesterday&#x27;s entry. 26b1ed8 (28 Nov 21:55) logs the mouth&#x27;s playback report after a clock reply. 066010d (00:08) lets a clock question survive a cut-off or repeated wake phrase. 2041b67 (07:27) adds cloud_first to companion/hybrid_router.py: a CLOUD_FIRST_LOCAL frozenset keeps device commands, say-again, time and date, and empty turns on local Gemma, and sends every other turn class to the cloud. The live drop-in deploy/hank.service.d/98-telnyx-hybrid.conf now sets HANK_ROUTER_MODE=cloud_first against HANK_CLOUD_BRAIN=openai:gpt-5.4-mini and a 2.0 s timeout. tests/test_router_cloud_first.py adds 51 lines. The 06:58 turn still landed on local Gemma.</p>
+    <p>Fleet: OpenRouter $4.22 left (5321.20 credits, 5316.98 spent), down $2.74 from yesterday and under the $15 floor. Last 30 Days Daily Digest is on its eighth straight 402 from the 08:31 run. Edge AI Hardware Watch recovered from its long 402 pause and published at 07:07. Both wrapped jobs still dead: granola-poll-inner.sh writes an empty-stderr hash since 29 Sep 22:24, and important-mail-triage-inner.sh carries a new signature from 19 Nov. The box rebooted 27 Nov 18:39 onto kernel 6.8.0-151, uptime 1d13h. Disk 82% with 13 GB free.</p>
+    <p>Worth a look: <a href="https://phoronix.com/news/ASUS-Ascent-QN10-Linux.">https://phoronix.com/news/ASUS-Ascent-QN10-Linux.</a> Qualcomm&#x27;s patch series brings the Snapdragon X2 Elite mini PC up under Linux for the v7.5 window.</p>
+  </div>
+</article>
+
 <article class="briefing" id="b-202611290707">
   <p class="meta"><time datetime="2026-11-29T07:07+0100">2026-11-29 · 07:07 CET</time><span class="source">Edge AI Hardware Watch</span></p>
   <h2 class="headline">ASUS Ascent QN10 Snapdragon X2 Elite mini PC gets Linux support</h2>

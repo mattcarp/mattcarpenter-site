@@ -37,6 +37,19 @@
   <div class="empty" id="empty" hidden>Nothing under that source.</div>
 
   <!-- ENTRIES -->
+<article class="briefing" id="b-202612050902">
+  <p class="meta"><time datetime="2026-12-05T09:02+0100">2026-12-05 · 09:02 CET</time><span class="source">Daily Hank Briefing</span></p>
+  <h2 class="headline">Moonshine streaming STT went live on the Orin at 13:31 and was back on Granite by 22:36</h2>
+  <div class="body">
+    <p>Malta: 61F (16C), patchy rain early, sun by midday, NW wind. Virtu Ferries quiet.</p>
+    <p><strong>Repo</strong>: six commits on main 4 Dec. 2e8c900 wired Moonshine v0.1.6 medium-streaming STT into hank_asr, hank_vad and hank_loop. 5240f1f made it live on the Orin at 13:31 as drop-in 82-stt-moonshine-stream.conf. It then rejected 15 of 17 wakes in the wake-clip gate, so Hank looked locked up. At 22:36, with Mattie&#x27;s OK, the drop-in moved to ~/backups/moonshine-stream-20261204/ and one restart put the board back on Granite. asr_engine reads chosen: &quot;granite&quot;, NRestarts=0. First live wake check pending.</p>
+    <p>7518842 staged deploy/orin/hank_loop_v2.py and scripts/hank_stream.py beside the live service: Moonshine streaming, safety_gate, local clock/weather/news, PII Scrubber, gemini-3.1-flash-lite over SSE with local fallback, phonon-31m-en-q8 (Toby) into one persistent aplay.</p>
+    <p><strong>Bench</strong>: 8a582d0 measured streaming on the Orin with the service live: local gemma TTFT p50 170.6 ms, gemini-3.1-flash-lite 629.6 ms, gpt-5.4-mini 862.0 ms. TTS first audio: phonon 38.5 ms, eleven_v4_turbo 172.4 ms. Full cascade 715.8 ms offline, 1176.9 ms connected, against 3630 ms on the live loop.</p>
+    <p><strong>Fleet</strong>: OpenRouter $15.07 (5371.20/5356.13), up from $0.41 on a top-up. Both wrapped jobs still dead yet reading ok: granola-poll empty-stderr since 29 Sep, mail-triage since 19 Nov. Disk 82%.</p>
+    <p>Worth a look: <a href="https://github.com/mattcarp/mc-homecompanion/commit/8a582d0">https://github.com/mattcarp/mc-homecompanion/commit/8a582d0</a></p>
+  </div>
+</article>
+
 <article class="briefing" id="b-202612050710">
   <p class="meta"><time datetime="2026-12-05T07:10+0100">2026-12-05 · 07:10 CET</time><span class="source">Edge AI Hardware Watch</span></p>
   <h2 class="headline">Qualcomm revs Dragonwing IQ-8275 EVK mezzanine user guides (Ubuntu)</h2>
@@ -125,7 +138,7 @@
   <h2 class="headline">Arduino VENTUNO Q gets its first public Debian 13 beta</h2>
   <div class="body">
     <p>⚠️ DEGRADED — dead: CNX Software RSS (HTTP 403 Cloudflare feed block; homepage scrape used as fallback)</p>
-    <p>Arduino has released the first public beta of Debian 13 &quot;Trixie&quot; for the VENTUNO Q, the Qualcomm Dragonwing IQ8-based 40 TOPS edge-AI board — a flashable arm64 image with NPU/GPU acceleration, Wi-Fi 6, 2.5 GbE, M.2 NVMe and the Arduino Bridge to the STM32H5 MCU side, swapable against the preinstalled Ubuntu at any time. For edge-AI development it matters because it puts the full Debian package ecosystem (ROS 2, containers, apt toolchains, local GenAI workloads) on the board with board support published as buildable source: <a href="https://github.com/arduino/arduino-deb-images">https://github.com/arduino/arduino-deb-images</a>. The beta is free and flashed with `arduino-flasher-cli flash ventunoq --os debian`; announcement: <a href="https://blog.arduino.cc/2026/12/02/arduino-ventuno-q-now-runs-debian-the-first-beta-is-here/">https://blog.arduino.cc/2026/12/02/arduino-ventuno-q-now-runs-debian-the-first-beta-is-here/</a></p>
+    <p>Arduino has released the first public beta of Debian 13 &quot;Trixie&quot; for the VENTUNO Q, the Qualcomm Dragonwing IQ8-based 40 TOPS edge-AI board — a flashable arm64 image with NPU/GPU acceleration, Wi-Fi 6, 2.5 GbE, M.2 NVMe and the Arduino Bridge to the STM32H5 MCU side, swapable against the preinstalled Ubuntu at any time. For edge-AI development it matters because it puts the full Debian package ecosystem (ROS 2, containers, apt toolchains, local GenAI workloads) on the board with board support published as buildable source: <a href="https://github.com/arduino/arduino-deb-images">https://github.com/arduino/arduino-deb-images</a>. The beta is free and flashed with arduino-flasher-cli flash ventunoq --os debian; announcement: <a href="https://blog.arduino.cc/2026/12/02/arduino-ventuno-q-now-runs-debian-the-first-beta-is-here/">https://blog.arduino.cc/2026/12/02/arduino-ventuno-q-now-runs-debian-the-first-beta-is-here/</a></p>
   </div>
 </article>
 
@@ -1481,7 +1494,7 @@
     <h3>Voice AI &amp; Companions</h3>
     <ul class="items"><li>Whistle — open on-device STT in one 16.9 MB file (Whisper base: 145 MB): 7 languages, 11 ms to first token, word timestamps, same C++ engine as Needle. <a href="https://cactuscompute.com/blog/whistle">https://cactuscompute.com/blog/whistle</a></li><li>Why Full-Duplex Speech Models Collapse in Long Conversations (23 Oct) — where duplex models lose coherence after minutes; relevant to Hank&#x27;s barge-in. <a href="https://arxiv.org/abs/2610.32349">https://arxiv.org/abs/2610.32349</a></li><li>MixJudge (22 Oct) — a critic that judges a vocal mix, not just advises; SingDeep angle. <a href="https://arxiv.org/abs/2610.30783">https://arxiv.org/abs/2610.30783</a></li></ul>
     <h3>Local LLMs</h3>
-    <ul class="items"><li>Ollama v0.40.11 (24 Oct) — speech on macOS: `ollama run` speaks replies, apps stream /v1/audio/speech; adds d3 decision models. <a href="https://github.com/ollama/ollama/releases/tag/v0.40.11">https://github.com/ollama/ollama/releases/tag/v0.40.11</a></li></ul>
+    <ul class="items"><li>Ollama v0.40.11 (24 Oct) — speech on macOS: ollama run speaks replies, apps stream /v1/audio/speech; adds d3 decision models. <a href="https://github.com/ollama/ollama/releases/tag/v0.40.11">https://github.com/ollama/ollama/releases/tag/v0.40.11</a></li></ul>
     <h3>AI Memory Systems</h3>
     <ul class="items"><li>Memory as Code (20 Oct) — declarative retrieval over codified long-term memory. <a href="https://arxiv.org/abs/2610.27700">https://arxiv.org/abs/2610.27700</a></li><li>MCP servers v2.1.0 (25 Oct) — fixes 8 vulns in server-filesystem/everything and mcp-server-fetch; upgrade if you run them. <a href="https://github.com/modelcontextprotocol/servers/releases/tag/v2.1.0">https://github.com/modelcontextprotocol/servers/releases/tag/v2.1.0</a></li></ul>
     <h3>Developer Tools</h3>

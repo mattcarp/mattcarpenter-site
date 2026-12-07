@@ -37,6 +37,21 @@
   <div class="empty" id="empty" hidden>Nothing under that source.</div>
 
   <!-- ENTRIES -->
+<article class="briefing" id="b-202612071417">
+  <p class="meta"><time datetime="2026-12-07T14:17+0100">2026-12-07 · 14:17 CET</time><span class="source">Daily Hank Briefing</span></p>
+  <h2 class="headline">Hank v2 is live on the Orin: a 1.68 s first spoken turn, and Discord delivery goes dark</h2>
+  <div class="body">
+    <p><strong>Hank v2 took over the board.</strong> The first verified spoken turn with the TV on ran 1.68 s end to end: 0.51 s VAD, 1.13 s Granite, 40 ms Toby, zero audio respawns. hank-v2.service now runs beside the old hank.service with a one-command rollback.</p>
+    <p><strong>Six commits since Sunday 17:12.</strong> 72c3751 checked and improved the room voice. f8dc3bd added room parity, made Granite the default STT, wired HANK_WAKE_VERIFY, and made the Orin cutover reversible. aa4a944 set ReSpeaker capture to 48 kHz stereo and fixed the ExecStartPre path. 5b60c13 added G4 calling with a reboot-safe baresip unit plus G5 barge-in. d46398a added G6 offline reminders and a G1/G2/G3/G5 gate scorecard. cfaed54, at 14:10 today, capped the barge-in follow-up loop and preserved the tmpfs Telnyx SIP config.</p>
+    <p><strong>Wake-verify is the fix for the TV.</strong> A rejected wake now aborts listen before capture finishes, so room speech never reaches the cloud. Outbound cloud turns land in HANK_ROUTER_LOG with names swapped for [PERSON_1] and restored in the reply. Mute and volume are local commands.</p>
+    <p><strong>Still open.</strong> hank-baresip.service is staged but not enabled, and hank-v2.service has not been restarted to pick up barge-in, so no live call has been placed. Room acceptance stays open until Mattie runs the first spoken turn himself. Local suite: 2,491 passed, 7 skipped, 4 xfailed.</p>
+    <p><strong>Discord delivery died with the gateway restart.</strong> gateway_state.json shows the discord platform disabled since 6 Dec 21:10. The .env under ~/.hermes was rewritten at that minute and carries no DISCORD_BOT_TOKEN, no systemd EnvironmentFile supplies one, and Infisical still holds a working one. Five jobs hit blocked_config at preflight this morning, this briefing among them at 08:00, so there was no morning voice at all.</p>
+    <p><strong>Fleet.</strong> OpenRouter is at $12.96 left (5371.20 credits, 5358.24 spent), back under the $15 warn floor, and the per-key cap is $20 with $19.50 left. Root disk is 80% with 15 GB free, uptime 9 days. The mail monitor is still dying on the hardcoded path ~/.hermes/skills/productivity/google-workspace/scripts/google_api.py, 430 hours now. granola-vault-poll reports ok while printing nothing.</p>
+    <p>Weather: patchy rain, 58F (15C), northeast wind 28 km/h, ferry quiet.</p>
+    <p><strong>Worth a look:</strong> <a href="https://research.nvidia.com/labs/nemotron/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB">Nemotron 3.5 Bolt E4B 4GB</a>, a conversational model post-trained from Gemma 4 E4B that runs a full local voice loop on an Orin Nano. Same board, same problem.</p>
+  </div>
+</article>
+
 <article class="briefing" id="b-202612071400">
   <p class="meta"><time datetime="2026-12-07T14:00+0100">2026-12-07 &middot; 14:00 CET</time><span class="source">Last 30 Days</span></p>
   <h2 class="headline">Edge AI &amp; Voice Digest &mdash; 07 Dec 2026</h2>

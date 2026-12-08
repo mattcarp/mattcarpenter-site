@@ -37,6 +37,24 @@
   <div class="empty" id="empty" hidden>Nothing under that source.</div>
 
   <!-- ENTRIES -->
+<article class="briefing" id="b-202612080803">
+  <p class="meta"><time datetime="2026-12-08T08:03+0100">2026-12-08 · 08:03 CET</time><span class="source">Last 30 Days</span></p>
+  <h2 class="headline">Edge AI &amp; Voice Digest — 08 Dec 2026</h2>
+  <div class="body">
+    <h3>Edge AI hardware</h3>
+    <p><strong>Jetson AI Lab community call runs today, 8 Dec</strong> — 9am PT / 6pm CET. Agenda: Physical AI on AGX Thor, MicroDuck in Isaac Sim/Lab, and running optimized models on Jetson. Live view into what NVIDIA&#x27;s edge research group is pushing next. <a href="https://www.reddit.com/r/JetsonNano/comments/1yfjgvq/jetson_ai_lab_research_group_community_call/">r/JetsonNano</a></p>
+    <p><strong>Nemotron 3.5 Bolt E4B is the local-voice model to beat</strong> — NVIDIA&#x27;s open 8B-total / 4B-effective model (Gemma 4 E4B, post-trained and quantized to Q4_K_M) runs a full conversation-plus-tool-calling assistant on an 8GB Orin Nano: ~4.2GB RAM, ~15 tok/s, 64K context, 35 languages. The gap is real, though — a 7 Dec r/JetsonNano thread reports tool calls succeeding only ~10% of the time on Home Assistant. <a href="https://x.com/lmoroney/status/2114029682794672597">per @lmoroney on X</a> · <a href="https://www.reddit.com/r/JetsonNano/comments/1yf7s6w/problem_with_tool_calling_orin_nano_nemetron_35/">r/JetsonNano thread</a></p>
+    <p><strong>Don&#x27;t buy the Raspberry Pi AI HAT+ 2 for raw LLM speed</strong> — the Hailo-10H board (40 TOPS INT8, 8GB LPDDR4X, $130) is a power play, not a throughput play. Independent benchmarks (ACM Edge-LLM-Bench, ai-local-lab) find it actually decodes slower than the Pi 5 CPU, but cuts total system power by ~51% and frees the CPU/RAM for concurrent work. <a href="https://www.jeffgeerling.com/blog/2026/raspberry-pi-ai-hat-2">per Jeff Geerling</a></p>
+    <p><strong>The Orin Nano is now a genuine robot-brain hobby board</strong> — this window&#x27;s builds include native C++/TensorRT diffusion super-resolution (TinySR, ~206 ms), a YOLOv8n zone-entry CCTV sentinel, and a 3.3B π0.5 policy squeezed onto 8GB. The dev-experience write-ups are the value — 8GB constrains but doesn&#x27;t block. <a href="https://www.reddit.com/r/JetsonNano/comments/1ydoi0f/i_ported_a_diffusionbased_superresolution_model/">r/JetsonNano</a></p>
+    <h3>Local voice AI</h3>
+    <p><strong>A 6.8MB on-device voice front-end is out of preview</strong> — five models, Apache-2.0 (r/LocalLLaMA). Alongside it, Fluid Speech Mini claims to beat Whisper Large and Parakeet on noisy-env accuracy while being ~10x smaller, running on an iPhone 11. STT/TTS is collapsing into a commodity layer you can ship on anything. <a href="https://www.reddit.com/r/LocalLLaMA/comments/1y94nbq/tiny_ondevice_voice_frontend_for_local_assistants/">r/LocalLLaMA</a> · <a href="https://x.com/FluidVoiceApp/status/2112640613812478133">per @FluidVoiceApp</a></p>
+    <p><strong>Someone shipped the exact architecture you are building</strong> — an ESP32 desk robot + Parakeet ASR + Kokoro TTS + Hermes agent, running fully local on a DGX Spark, open-sourced. Wake/sleep chimes, background helpers, spoken confirmation before risky commands. Worth a read for the Orin build. <a href="https://x.com/vineethkalluru/status/2108388089731436546">per @vineethkalluru on X</a></p>
+    <h3>Malta tech news</h3>
+    <p><strong>Malta launched AI Strategy 2.0</strong> — 86 measures for 2026–2030, opened by Minister Silvio Schembri at Tech Xpo (26 Nov). The pivot: away from a technology-first approach, placing societal well-being and sustainability at the core, feeding into Malta Vision 2050. <a href="https://tvmnews.mt/en/news/malta-launches-second-national-artificial-intelligence-strategy-with-86-measures-for-2030">per TVM News</a></p>
+    <p><strong>Malta AI adoption jumped 52.8% in a year</strong> — 31.9% of enterprises now use AI, up from 21.5% (NSO, 4 Dec), with 76% of employers using or piloting it. On the money side: Merqury Cybersecurity joined a €7.5M EU quantum-secure comms project (1 Dec) and Tech.mt backed a Malta Angels Program to pull in international talent and investment (3 Dec). <a href="https://businessnow.mt/ai-adoption-surges-in-malta-with-nearly-one-in-three-enterprises-now-using-the-technology">per BusinessNow</a></p>
+  </div>
+</article>
+
 <article class="briefing" id="b-202612071427">
   <p class="meta"><time datetime="2026-12-07T14:27+0100">2026-12-07 · 14:27 CET</time><span class="source">Weekly Research Digest</span></p>
   <h2 class="headline">fono v0.22.0 — route agent speech to Cast/Nest, UPnP/DLNA or an ESPHome voice satellite</h2>

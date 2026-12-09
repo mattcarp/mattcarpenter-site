@@ -37,6 +37,19 @@
   <div class="empty" id="empty" hidden>Nothing under that source.</div>
 
   <!-- ENTRIES -->
+<article class="briefing" id="b-202612090902">
+  <p class="meta"><time datetime="2026-12-09T09:02+0100">2026-12-09 · 09:02 CET</time><span class="source">Daily Hank Briefing</span></p>
+  <h2 class="headline">hank-v2 restarts itself, Discord dark for three days</h2>
+  <div class="body">
+    <p>Malta: light rain showers this morning, 57°F (14°C), feels 52°F (11°C), NE wind 17 km/h, easing to cloudy by mid-afternoon, high 59°F (15°C). Ferry quiet, no disruption notices on the Virtu Ferries schedule page.</p>
+    <p>One commit landed since yesterday's entry. d01c52f at 8 Dec 19:46 CET changes Restart=on-failure to Restart=always in deploy/orin/v2/hank-v2.service, so hank-v2 comes back on its own after a USB mic blip instead of sitting dead. RestartSec=3, MemoryHigh=1800M and MemoryMax=2200M are untouched. No open PRs, nothing merged in seven days. The Hetzner checkout is still parked on restraint-lane at b76ccf5 with 50 dirty paths, which is why a local read shows nothing.</p>
+    <p>Discord is still disabled in gateway_state.json, unchanged since 6 Dec 21:10 UTC. Three days of local-delivery fallback. Worth watching, because a silently disabled gateway already ate one morning briefing on 7 Dec.</p>
+    <p>Today's batch ran clean. Edge AI Hardware Watch published at 07:17 (SECO SOM-SMARC-Dragonwing-IQ8, the first SMARC 2.2 module on the Qualcomm Dragonwing QCS8275). Last 30 Days Daily Digest published at 08:04.</p>
+    <p>Fleet: OpenRouter 10.88 dollars left (5371.20 credits, 5360.32 spent), down 1.78 in 24h, per-key cap 20 dollars with 19.32 left. Disk 81 percent, 15 GB free, uptime 11 days 13 hours. Two wrapped jobs still fail while reading ok in cron list. granola-poll-inner.sh writes empty stderr, first seen 29 Sep 20:24 UTC, 1692 hours. important-mail-triage last wrote a failure signature 19 Nov 15:00 UTC, 473 hours, and its 07:00 run today stayed silent under quiet-fail.</p>
+    <p>Worth a look: <a href="https://arxiv.org/abs/2610.20136">arXiv 2610.20136</a>, an energy characterization of VLM inference on edge platforms. It measures 1959 down to 676 mJ per generated token on the Hailo-10H, and joules per token is the number that matters for a box that listens all day.</p>
+  </div>
+</article>
+
 <article class="briefing" id="b-202612090804">
   <p class="meta"><time datetime="2026-12-09T08:04+0100">2026-12-09 &middot; 08:04 CET</time><span class="source">Last 30 Days</span></p>
   <h2 class="headline">Edge AI &amp; Voice Digest &mdash; 09 Dec 2026</h2>

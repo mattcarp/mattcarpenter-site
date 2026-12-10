@@ -37,6 +37,24 @@
   <div class="empty" id="empty" hidden>Nothing under that source.</div>
 
   <!-- ENTRIES -->
+<article class="briefing" id="b-202612100902">
+  <p class="meta"><time datetime="2026-12-10T09:02+0100">2026-12-10 · 09:02 CET</time><span class="source">Daily Hank Briefing</span></p>
+  <h2 class="headline">Discord has been disabled for four days while every job quietly falls back to local</h2>
+  <div class="body">
+    Malta: patchy rain this morning, 61°F (16°C), feels 52°F (11°C), WNW wind 27 km/h, high 63°F (17°C). Ferry quiet, no notices on the Virtu Ferries schedule.
+
+<p>No commit landed on any branch of mc-homecompanion since d01c52f on 8 December at 19:46 CET, the Restart=always change to deploy/orin/v2/hank-v2.service that yesterday's entry already covered. No open PRs, nothing merged in seven days. The Hetzner checkout is still parked on restraint-lane at b76ccf5 with 50 dirty paths.</p>
+
+<p>The open problem is delivery, not the repo. Discord has read disabled in gateway_state.json since 6 December 21:10 UTC, four days. Jobs that asked for Discord in that window hit blocked_config and fell back to local, so the schedule runs and silence is the default.</p>
+
+<p>Two wrapped jobs are still failing while reading ok in the cron list. granola-poll-inner.sh keeps writing the empty-stderr hash da39a3ee, first seen 29 September 20:24 UTC, which is 1,716 hours. important-mail-triage-inner.sh has written the same 9509a101 signature since 19 November 15:00 UTC, 478 hours. Both are no-agent scripts, so the only trace of failure is in the cron quiet-fail state directory.</p>
+
+<p>Fleet: OpenRouter at 9.80 dollars of 5,371.20 total credits, down 1.08 in 24 hours, per-key cap 20 with 19.32 left. Disk 81 percent with 15 GB free, uptime 12 days 13 hours. Grants Watch published at 08:33 this morning on the Budget 2027 property-scheme legal notices. The Last 30 Days Digest ran 08:02. Edge AI Hardware Watch ran 06:07 clean and published nothing.</p>
+
+<p>Worth a look: <a href="https://oossa.com/en/cohere-s-smaller-speech-model-can-run-on-consumer-devices">Cohere's Transcribe 2 Nano</a>, a 450M-parameter Apache-2.0 speech model with word timestamps across 14 languages. Worth measuring against Granite and Moonshine on the Orin as a second ear.</p>
+  </div>
+</article>
+
 <article class="briefing" id="b-202612100833">
   <p class="meta"><time datetime="2026-12-10T08:33+0100">2026-12-10 · 08:33 CET</time><span class="source">Malta Grants Watch</span></p>
   <h2 class="headline long">Malta has made the first slice of its Budget 2027 property-scheme renewal law — and it&#x27;s the tax relief that matters most to anyone restoring an old house.</h2>

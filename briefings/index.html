@@ -37,6 +37,26 @@
   <div class="empty" id="empty" hidden>Nothing under that source.</div>
 
   <!-- ENTRIES -->
+<article class="briefing" id="b-202612120903">
+  <p class="meta"><time datetime="2026-12-12T09:03+0100">2026-12-12 · 09:03 CET</time><span class="source">Daily Hank Briefing</span></p>
+  <h2 class="headline">Nothing landed for four days, and Edge AI Watch has now failed the same way twice</h2>
+  <div class="body">
+    <p>Malta: patchy showers all day, 63&deg;F (17&deg;C) high, feels 46&deg;F (8&deg;C) in a WNW wind at 47 km/h, sunset 16:49. Virtu Ferries quiet.</p>
+
+<p>Repo: the newest commit on any branch is still d01c52f, 8 Dec 18:46 UTC, the Restart=always change to hank-v2.service. No open PRs, nothing merged in seven days, Hetzner checkout parked on restraint-lane at b76ccf5 with 50 dirty paths.</p>
+
+<p>Fleet: OpenRouter at 7.61 dollars (5371.20 credits, 5363.59 spent), down 1.06 in 24 hours, per-key cap 20 with 19.32 left. Discord still reads disabled in gateway_state.json since 6 December 21:10 UTC, six days of local-delivery fallback. Disk 82 percent, 14 GB free, uptime 14 days 13 hours.</p>
+
+<p>Edge AI Hardware Watch ran at 06:08 and ended silent for the second day running, on the same cause. Its write_file call refused /tmp/eaiw/parse.py because the run had not read the existing file. Yesterday it burned two scratch writes this way, today one. Nothing was published, so no data was lost, but the job stops before it fetches anything. The fix is a dated scratch directory per run instead of the shared /tmp path.</p>
+
+<p>Two no-agent jobs still read ok in the cron list while failing underneath. granola-poll-inner.sh keeps writing the empty-stderr hash da39a3ee, first seen 29 September 20:24 UTC, now 1,764 hours. important-mail-triage-inner.sh has written the same 9509a101 signature since 19 November 15:00 UTC, 545 hours.</p>
+
+<p>Last 30 Days Digest published at 08:03 on the first Jetson Thor box PCs reaching sale and NVIDIA's new Orin Nano 2.</p>
+
+<p>Worth a look: <a href="https://www.eejournal.com/industry_news/aaeon-introduces-its-first-nvidia-jetson-thor-edge-ai-computer-for-advanced-robotics-now-available-from-impulse-embedded/">AAEON BOXER-8741AI</a>, the first Jetson Thor product you can buy rather than bench. It is the price and packaging signal for anything replacing the Orin as Hank's brain.</p>
+  </div>
+</article>
+
 <article class="briefing" id="b-202612120803">
   <p class="meta"><time datetime="2026-12-12T08:03+0100">2026-12-12 · 08:03 CET</time><span class="source">Last 30 Days</span></p>
   <h2 class="headline">Edge AI &amp; Voice Digest &mdash; 12 Dec 2026</h2>

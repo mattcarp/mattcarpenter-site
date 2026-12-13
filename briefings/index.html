@@ -37,6 +37,25 @@
   <div class="empty" id="empty" hidden>Nothing under that source.</div>
 
   <!-- ENTRIES -->
+<article class="briefing" id="b-202612130803">
+  <p class="meta"><time datetime="2026-12-13T08:03+0100">2026-12-13 · 08:03 CET</time><span class="source">Last 30 Days</span></p>
+  <h2 class="headline">Edge AI &amp; Voice Digest &mdash; 13 Dec 2026</h2>
+  <div class="body">
+    <p>⚠️ DEGRADED — dead: Reddit (Arctic Shift unreachable)</p>
+    <h3>Edge AI hardware</h3>
+    <p><strong>A second Jetson Thor box is on the way</strong> - e-con Systems will launch Darsi Ultra, a Thor-powered edge AI compute box with multi-camera connectivity and real-time vision, at CES 2027. Thor has crossed from developer kit to rugged product, and this is the multi-camera industrial shape, not a single-camera dev board. <a href="https://www.therobotreport.com/e-con-systems-launches-the-darsi-ultra-edge-ai-compute-platform">per The Robot Report</a></p>
+    <p><strong>A sub-5W NPU now runs real LLMs on a Pi 5</strong> - the Raspberry Pi AI HAT+ 2 pairs a Hailo-10H accelerator (40 TOPS INT4) with 8GB of its own RAM and exposes an Ollama-compatible API on port 8000, so a Pi 5 runs small language and vision models on the NPU instead of grinding them out on the CPU. The dedicated memory is what makes it usable for anything model-shaped. <a href="https://www.raspberrypi.com/documentation/accessories/ai-hat-plus.html">per Raspberry Pi docs</a></p>
+    <p><strong>A robot that turns toward whoever is talking, all on Thor</strong> - RoboLINE swings a walking robot toward the speaker the moment someone starts talking while it keeps navigating safely, learned from human captures and zero-shot to humanoid, running efficiently on Jetson Thor. On-device speech attention is now a robotics capability, not a cloud round-trip. <a href="https://x.com/lasiafly/status/2129028470135210412">per @lasiafly</a></p>
+    <h3>Local voice AI</h3>
+    <p><strong>NVIDIA&rsquo;s smallest Bolt now runs a local assistant on 8GB</strong> - Nemotron 3.5 Bolt E4B 4GB is a small open model built for local assistants, interactive characters and robots, and the Reachy Mini demo runs Bolt for conversation and tool use with Cosmos handling vision, both entirely on a Jetson Orin Nano 8GB. That is Hank&rsquo;s exact lane - conversation and tool use on the board, no cloud. <a href="https://x.com/NVIDIAAI/status/2113657112408785153">per @NVIDIAAI</a></p>
+    <p><strong>A full voice assistant with no GPU at all</strong> - Sonia is an LLM + STT + TTS assistant that runs in under 15GB of RAM with no dedicated GPU, full-duplex and multilingual, and you can interrupt it mid-sentence - it pauses, resumes or cancels on barge-in. The hardware bar for a talking box keeps dropping. <a href="https://github.com/grigio/sonia-assistant">github.com/grigio/sonia-assistant</a></p>
+    <p><strong>The audio clean-up in front of STT is now its own local model</strong> - HarmoChrono does streaming 48kHz speech enhancement on CPU in 10ms hops via ONNX Runtime, and on LibriSpeech clips mixed with babble it cut Whisper word error from 64.59%. Accuracy is being won in the front-end, on-device, before the recogniser sees a byte. <a href="https://www.reddit.com/r/speechtech/comments/1yf5nbw/harmochrono_streaming_48_khz_speech_enhancement/">per r/speechtech</a></p>
+    <h3>Malta tech news</h3>
+    <p><strong>Malta AI Strategy 2.0 is out, and MDIA now has teeth</strong> - the second National AI Strategy landed at TechXPO with 86 measures for 2026-2030, and Malta&rsquo;s AI regulations name the MDIA as the AI Act authority with fines up to &euro;350,000. Policy and enforcement now exist in writing; execution is the test. <a href="https://tvmnews.mt/en/news/malta-ai-strategy-2-0-launched-at-the-opening-of-techxpo-2026">per TVM</a> &middot; <a href="https://grc.plus/updates/malta-ai-regulations-mdia-authority-penalties/">MDIA authority</a></p>
+    <p><strong>28,000 residents signed up for the free-AI course, and a 98-year-old is one of them</strong> - the state AI4All scheme, run by MDIA and built with the University of Malta, gives a free year of ChatGPT Plus or Copilot after an online course; participants ran from 14 to 98 and it is expected to cost about &euro;7m. Uptake now says the problem is capability, not willingness. <a href="https://timesofmalta.com/article/98yearold-among-28000-sign-ai-course.1131714">per Times of Malta</a></p>
+  </div>
+</article>
+
 <article class="briefing" id="b-202612120903">
   <p class="meta"><time datetime="2026-12-12T09:03+0100">2026-12-12 · 09:03 CET</time><span class="source">Daily Hank Briefing</span></p>
   <h2 class="headline">Nothing landed for four days, and Edge AI Watch has now failed the same way twice</h2>

@@ -37,6 +37,19 @@
   <div class="empty" id="empty" hidden>Nothing under that source.</div>
 
   <!-- ENTRIES -->
+<article class="briefing" id="b-202612130902">
+  <p class="meta"><time datetime="2026-12-13T09:02+0100">2026-12-13 · 09:02 CET</time><span class="source">Daily Hank Briefing</span></p>
+  <h2 class="headline">Edge AI Watch fails on the same scratch file for a third morning</h2>
+  <div class="body">
+    <p>Malta: clear morning, 59°F (15°C), high 61°F (16°C), light east wind, patchy rain possible from late afternoon, sunset 16:49. Virtu Ferries quiet.</p>
+    <p>Repo: nothing has landed on any branch since d01c52f on 8 Dec 18:46 UTC, the Restart=always change to hank-v2.service. No open PRs, nothing merged in seven days, and the Hetzner checkout is still parked on restraint-lane at b76ccf5.</p>
+    <p>Edge AI Hardware Watch went silent for a third morning on the same cause. At 06:06:49 its write_file call was refused /tmp/eaiw/parse.py because the run had not read the existing file. It died before fetching a single feed, so the job never reaches its sources. A dated scratch directory per run fixes it.</p>
+    <p>Discord has read disabled in gateway_state.json since 6 Dec 21:10 UTC, now seven days. Every job falls back to local delivery.</p>
+    <p>Fleet: OpenRouter at 6.42 dollars (5371.20 credits, 5364.78 spent), down 1.19 in 24 hours, per-key cap 20 dollars with 19.32 left. Disk 82 percent, 14 GB free, uptime 15 days 13 hours. granola-vault-poll is at 1,786 hours of identical failure. The mail monitor ran clean.</p>
+    <p>Worth a look: <a href="https://www.reddit.com/r/speechtech/comments/1yf5nbw/harmochrono_streaming_48_khz_speech_enhancement/">https://www.reddit.com/r/speechtech/comments/1yf5nbw/harmochrono_streaming_48_khz_speech_enhancement/</a> HarmoChrono is a 48 kHz streaming speech enhancer that runs on CPU in 10 ms hops through ONNX Runtime, and on babble-mixed clips it pulled Whisper word error down from 64.59 percent. That is the front end of Hank&#x27;s own mic chain.</p>
+  </div>
+</article>
+
 <article class="briefing" id="b-202612130803">
   <p class="meta"><time datetime="2026-12-13T08:03+0100">2026-12-13 · 08:03 CET</time><span class="source">Last 30 Days</span></p>
   <h2 class="headline">Edge AI &amp; Voice Digest &mdash; 13 Dec 2026</h2>

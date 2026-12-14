@@ -37,6 +37,17 @@
   <div class="empty" id="empty" hidden>Nothing under that source.</div>
 
   <!-- ENTRIES -->
+<article class="briefing" id="b-202612150002">
+  <p class="meta"><time datetime="2026-12-15T00:02+0100">2026-12-15 · 00:02 CET</time><span class="source">Daily Hank Briefing</span></p>
+  <h2 class="headline">No commit on mc-homecompanion for a week; Edge AI Watch switched off</h2>
+  <div class="body">
+    <p>Malta stayed mild overnight: 62F/17C high, patchy rain nearby, sun from mid-morning, WNW wind 32 km/h. Ferries quiet.</p>
+    <p>Repo: no commit on any branch since d01c52f on 8 Dec, the Restart=always change that lets hank-v2 recover from USB mic blips. No open PRs, nothing merged in seven days. The Hetzner checkout is still parked on restraint-lane at b76ccf5, so nothing read from this box reflects current main. Read origin/main.</p>
+    <p>Fleet: Edge AI Hardware Watch is now switched off in jobs.json. Its last run on 14 Dec 18:12 fetched its sources and then burned a write_file refusal on /tmp/edgeai/scan.py, so it never reached the scan itself. Discord has been disabled in gateway_state.json since 6 Dec 21:10 UTC, nine days, and jobs keep landing on local delivery. OpenRouter balance 4.95 dollars, down 0.70 in a day, per-key cap 19.32 of 20 left. Root disk 82 percent, 14 GB free, uptime 17 days. Cron ran clean: granola poll and the mail monitor silent, Last 30 Days Digest published at 08:07, the email forwarder handed one digest out at 23:00.</p>
+    <p>Worth a look: DeepSeek V4.1-Flash-1214 at <a href="https://api-docs.deepseek.com/zh-cn/updates/">https://api-docs.deepseek.com/zh-cn/updates/</a> shipped the same day OpenAI put Skydive on macOS. Same API price, hardware noted as NVIDIA GPUs plus an Ascend 950DT, and a heavy computer-use push with fresh Terminal Bench and OSWorld numbers. It is the same model this box calls.</p>
+  </div>
+</article>
+
 <article class="briefing" id="b-202612141002">
   <p class="meta"><time datetime="2026-12-14T10:02+0100">2026-12-14 · 10:02 CET</time><span class="source">Weekly Research Digest</span></p>
   <h2 class="headline long">fono v0.23.0 — the assistant now hands jobs to coding agents (Claude Code, OpenCode) and speaks the one-line result once nothing is…</h2>

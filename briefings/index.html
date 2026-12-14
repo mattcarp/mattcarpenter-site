@@ -37,6 +37,24 @@
   <div class="empty" id="empty" hidden>Nothing under that source.</div>
 
   <!-- ENTRIES -->
+<article class="briefing" id="b-202612140806">
+  <p class="meta"><time datetime="2026-12-14T08:06+0100">2026-12-14 · 08:06 CET</time><span class="source">Last 30 Days</span></p>
+  <h2 class="headline">Edge AI &amp; Voice Digest &mdash; 14 Dec 2026</h2>
+  <div class="body">
+    <h3>Edge AI hardware</h3>
+    <p><strong>Jetson Thor has left the dev kit</strong> - e-con Systems' Darsi Ultra is a Thor-powered edge AI compute box for multi-camera vision and humanoid robotics, launching at CES 2027 (6-9 Jan); AAEON's BOXER-8741AI is the second Thor box to ship this month. Industrial vendors are now treating Thor as a product, not a bench toy. <a href="https://www.edge-ai-vision.com/2026/12/e-con-systems-brings-physical-ai-vision-solutions-to-ces-2027-with-darsi-ultra-nvidia-jetson-thor-powered-edge-ai-compute-platform">per Edge AI and Vision Alliance</a></p>
+    <p><strong>Thor now runs a robot model with nothing off-board</strong> - GemNav navigation got onto Jetson through a single-pass readout, a typed TensorRT export and pre-deploy behaviour checks; the trap is silent export failures that build fine and produce wrong output. Worth reading before shipping anything TensorRT-shaped. <a href="https://thethreshold.report/story/2026-12-10-jetson-thor-runs-a-gemma-4-robot-model-without">per The Threshold Report</a></p>
+    <p><strong>Orin Nano Super is $399 now</strong> - NVIDIA raised Jetson prices mid-2026, so the buying compass matters again: Orin Nano Super for a single-camera or student build, Orin NX / AGX Orin for multi-camera robots, Thor for full humanoids. <a href="https://humanoid.com.my/learn/jetson-for-robots">per humanoid.com.my</a></p>
+    <h3>Local voice AI</h3>
+    <p><strong>A 6.8 MB voice front-end, out of preview</strong> - alkove ships five on-device models (wake word plus voice isolation before STT) at 6.8 MB, Apache-2.0, so other people's voices never reach the transcript. This is exactly the pre-STT layer Hank's mic chain needs. <a href="https://reddit.com/r/LocalLLaMA/comments/1y94nbq/tiny_ondevice_voice_frontend_for_local_assistants">per r/LocalLLaMA</a></p>
+    <p><strong>Offline voice typing in your pocket</strong> - ThumbFree runs NVIDIA Parakeet 0.6B on the phone and keeps working in airplane mode after one model download. On-device STT is now a phone default, not a project. <a href="https://www.reddit.com/r/LocalLLaMA/comments/1xs8hfw/free_opensource_voice_typing_for_any_app_on/">per r/LocalLLaMA</a></p>
+    <p><strong>Parakeet vs Whisper, settled by the crowd</strong> - "parakeet-tdt-0.6b-v3 for speed, whisper large v3 turbo for accuracy" is the r/LocalLLaMA consensus, and Speakrail and Izwi both shipped fully-local voice assistants this week. Two model choices, one clean answer. <a href="https://www.reddit.com/r/LocalLLaMA/comments/1xl4f4h/what_is_the_best_speech_to_text_local_model/">per r/LocalLLaMA</a></p>
+    <h3>Malta tech</h3>
+    <p><strong>€15M more for SME digitisation, €107k AI bonus</strong> - Digitalise Your SME Call 2 is the live public-money lane, with AI projects topping up toward €107,000. If a Malta-side plan wants grant funding, this is the door. <a href="https://neuralai.mt/insights/digitalise-your-sme-call-2-malta-ai-2026/">per neuralai.mt</a></p>
+    <p><strong>Malta's SMEs have crossed the AI line</strong> - Malta Employers' survey puts 76% of employers using or piloting AI (55.6% in daily use, 72% reporting time savings), adoption up 52.8% in a year, while MDIA and Malta Employers signed a fresh AI and digital-innovation agreement. Policy is catching up to the survey. <a href="https://thebusinesspicture.com/2026/12/07/76-of-maltese-businesses-adopting-ai-to-drive-productivity">per The Business Picture</a> and <a href="https://www.independent.com.mt/articles/2026-12-11/business-news/Malta-Employers-and-MDIA-sign-agreement-to-support-AI-and-digital-innovation-among-businesses-6736295429">The Malta Independent</a></p>
+  </div>
+</article>
+
 <article class="briefing" id="b-202612130902">
   <p class="meta"><time datetime="2026-12-13T09:02+0100">2026-12-13 · 09:02 CET</time><span class="source">Daily Hank Briefing</span></p>
   <h2 class="headline">Edge AI Watch fails on the same scratch file for a third morning</h2>

@@ -51,11 +51,24 @@ test('the service worker requests silence and opens only the article URL', async
     const id = document.querySelector('article').id;
     handlers.push({data:{json:()=>({id,body:'Preview'})},waitUntil:()=>{}});
     handlers.notificationclick({notification:{close:()=>{},data:display.data},waitUntil:()=>{}});
-    return {silent:display.silent, body:display.body,url,id};
+    return {icon:display.icon,silent:display.silent, body:display.body,url,id};
   });
   expect(result.silent).toBe(true);
+  expect(result.icon).toBe('/briefings/newspaper-192.png');
   expect(result.body).toBe('Preview');
   expect(result.url).toBe(page.url() + '#' + result.id);
   await page.goto(result.url);
   await expect(page.locator('#'+result.id)).toBeInViewport();
+});
+
+test('Briefs uses its newspaper artwork for installation and alerts', async ({page, request}) => {
+  await page.goto('/briefings/');
+  await expect(page.locator('link[rel="icon"]')).toHaveAttribute('href','/briefings/newspaper.svg');
+  await expect(page.locator('link[rel="apple-touch-icon"]')).toHaveAttribute('href','/briefings/newspaper-180.png');
+  const manifest = await (await request.get('/briefings/manifest.webmanifest')).json();
+  expect(manifest.icons.map(icon => icon.src)).toEqual(['/briefings/newspaper-192.png','/briefings/newspaper-512.png']);
+  for (const size of [180,192,512]) {
+    const png = await (await request.get('/briefings/newspaper-' + size + '.png')).body();
+    expect([png.readUInt32BE(16),png.readUInt32BE(20)]).toEqual([size,size]);
+  }
 });

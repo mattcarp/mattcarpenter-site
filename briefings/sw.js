@@ -1,7 +1,7 @@
 self.addEventListener('push', event => {
   const item = event.data.json()
   event.waitUntil(self.registration.showNotification("Mattie's Daily Briefing", {
-    body:item.body, data:item.id, tag:item.id, silent:true, icon:'/apple-touch-icon.png'
+    body:item.body, data:item.id, tag:item.id, silent:true, icon:'/briefings/newspaper-192.png'
   }))
 })
 

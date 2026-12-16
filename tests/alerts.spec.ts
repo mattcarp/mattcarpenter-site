@@ -72,3 +72,47 @@ test('Briefs uses its newspaper artwork for installation and alerts', async ({pa
     expect([png.readUInt32BE(16),png.readUInt32BE(20)]).toEqual([size,size]);
   }
 });
+
+test('the Dock badge counts distinct editions across worker restarts and clears on open', async ({page}) => {
+  await page.goto('/briefings/');
+  const counts = await page.evaluate(async () => {
+    const source = await (await fetch('/briefings/sw.js')).text();
+    const counts: number[] = [];
+    const worker = () => {
+      const handlers = {};
+      const scope = {
+        addEventListener:(type, cb) => handlers[type] = cb,
+        registration:{showNotification:async()=>{}},
+        navigator:{setAppBadge:async n=>counts.push(n),clearAppBadge:async()=>counts.push(0)},
+        caches, location
+      };
+      new Function('self',source)(scope);
+      return handlers;
+    };
+    const push = async id => {
+      let pending;
+      worker().push({data:{json:()=>({id,body:'Preview'})},waitUntil:p=>pending=p});
+      await pending;
+    };
+    await push('b-202612161015');
+    await push('b-202612161015');
+    await push('b-202612171015');
+    let pending;
+    worker().message({data:'briefs-open',waitUntil:p=>pending=p});
+    await pending;
+    await push('b-202612181015');
+    return counts;
+  });
+  expect(counts).toEqual([1,1,2,0,1]);
+});
+
+test('the installed app signals a visible open', async ({page}) => {
+  await page.addInitScript(() => {
+    Object.defineProperty(navigator,'standalone',{value:true});
+    Object.defineProperty(navigator,'serviceWorker',{value:{ready:Promise.resolve({
+      active:{postMessage:msg=>document.body.dataset.signal=msg}
+    })}});
+  });
+  await page.goto('/briefings/');
+  await expect(page.locator('body')).toHaveAttribute('data-signal','briefs-open',{timeout:1500});
+});

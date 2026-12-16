@@ -11,6 +11,14 @@
     result.textContent = 'This device does not support Web Push.'
     return
   }
+  function markOpened() {
+    if (document.visibilityState !== 'visible') return
+    navigator.serviceWorker.ready.then(registration => {
+      if (document.visibilityState === 'visible') registration.active?.postMessage('briefs-open')
+    })
+  }
+  document.addEventListener('visibilitychange', markOpened)
+  markOpened()
   if (localStorage.getItem('briefs-paired') && Notification.permission === 'granted') {
     result.textContent = 'This iPhone is paired.'
     navigator.serviceWorker.register('/briefings/sw.js').catch(() => {

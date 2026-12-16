@@ -1,0 +1,61 @@
+import { test, expect } from '@playwright/test';
+
+for (const width of [375, 768, 1440]) {
+  test('briefing setup at ' + width, async ({ page }) => {
+    await page.setViewportSize({ width, height: 900 });
+    const errors: string[] = [];
+    page.on('pageerror', e => errors.push(e.message));
+    await page.goto('/briefings/#alerts');
+    await expect(page.getByText('Daily alerts', { exact: true })).toBeVisible({timeout:3000});
+    await expect(page.locator('#steps')).toBeVisible();
+    expect(await page.evaluate(() => document.body.scrollWidth <= innerWidth)).toBe(true);
+    await page.screenshot({path: '../setup-' + width + '.png'});
+    expect(errors).toEqual([]);
+  });
+}
+
+test('permission follows the button and pairing requires a server receipt', async ({page}) => {
+  await page.addInitScript(() => {
+    Object.defineProperty(navigator,'standalone',{value:true});
+    Object.defineProperty(window,'Notification',{value:{requestPermission:async ()=>'granted'}});
+    Object.defineProperty(navigator,'serviceWorker',{value:{register:async()=>{},ready:Promise.resolve({
+      pushManager:{getSubscription:async()=>null,subscribe:async()=>({endpoint:'test'})}
+    })}});
+  });
+  let attempts = 0;
+  await page.route('https://briefs.91-99-2-222.sslip.io/**', route => {
+    const key = route.request().url().endsWith('/key');
+    return route.fulfill({status:key ? 200 : ++attempts === 1 ? 403 : 201,
+      headers:{'Access-Control-Allow-Origin':'*'},json:key ? {key:'AAAA'} : {paired:true}});
+  });
+  await page.goto('/briefings/#alerts');
+  await page.getByLabel('Pairing code').fill('1234567890');
+  await page.getByRole('button',{name:'Enable alerts'}).click();
+  await expect(page.locator('#result')).toContainText('Check the code');
+  await page.getByRole('button',{name:'Enable alerts'}).click();
+  await expect(page.locator('#result')).toContainText('paired');
+});
+
+test('the service worker requests silence and opens only the article URL', async ({page}) => {
+  await page.goto('/briefings/');
+  const result = await page.evaluate(async () => {
+    const source = await (await fetch('/briefings/sw.js')).text();
+    const handlers = {};
+    let display, url;
+    const worker = {
+      addEventListener:(type, cb) => handlers[type] = cb,
+      registration:{showNotification:(title, options) => display = options},
+      clients:{openWindow:target => url = target}, location
+    };
+    new Function('self',source)(worker);
+    const id = document.querySelector('article').id;
+    handlers.push({data:{json:()=>({id,body:'Preview'})},waitUntil:()=>{}});
+    handlers.notificationclick({notification:{close:()=>{},data:display.data},waitUntil:()=>{}});
+    return {silent:display.silent, body:display.body,url,id};
+  });
+  expect(result.silent).toBe(true);
+  expect(result.body).toBe('Preview');
+  expect(result.url).toBe(page.url() + '#' + result.id);
+  await page.goto(result.url);
+  await expect(page.locator('#'+result.id)).toBeInViewport();
+});

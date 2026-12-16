@@ -11,7 +11,20 @@
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="stylesheet" href="/mc.css">
 <link rel="alternate" type="application/rss+xml" title="Mattie's Briefs" href="/briefings/feed.xml">
+<link rel="manifest" href="/briefings/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script defer src="/briefings/alerts.js"></script>
 <style>
+  article.briefing { overflow-wrap:anywhere; }
+  #alerts { margin: 0 0 16px; font: 400 15px/1.5 var(--sans); }
+  #alerts summary { cursor:pointer; color:var(--ac-blue); padding:8px 0; }
+  #alerts p { max-width:60ch; margin:8px 0; }
+  #alerts input, #alerts button { border:1px solid var(--dim); background:var(--panel); color:var(--ink); font:inherit; font-size:16px; padding:8px; border-radius:8px; min-height:44px; margin:8px 0; }
+  #alerts input { width:13ch; }
+  #alerts button { color:var(--ac-blue); cursor:pointer; }
+  #alerts label { display:block; }
+  #alerts :focus-visible { outline:2px solid var(--ac-amber); }
+
   .why { display:block; margin-top:.25em; font-size:.85em; color:#a8aeb8; font-style:italic; }
   ul.verdicts { margin-top:.4em; }
 </style>
@@ -33,6 +46,18 @@
     <div class="stat"><b id="k-span">&mdash;</b><span>days covered</span></div>
   </div>
 
+  <details id="alerts">
+    <summary>Daily alerts</summary>
+    <p>Get a short summary when the daily briefing is ready. Tap the banner to open the article.</p>
+    <p id="steps">On iPhone, open this page in Safari. Tap Share, then Add to Home Screen. Open Briefs from the Home Screen and select Daily alerts.</p>
+    <form id="pair" hidden>
+      <label for="code">Pairing code</label>
+      <input id="code" type="text" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9]{10}" maxlength="10" required>
+      <button>Enable alerts</button>
+    </form>
+    <p id="result" role="status"></p>
+    <p>For quiet banners, open Settings → Notifications → Briefs. Keep Banners on and turn Sounds off.</p>
+  </details>
   <div class="filters" id="filters"></div>
   <div class="empty" id="empty" hidden>Nothing under that source.</div>
 

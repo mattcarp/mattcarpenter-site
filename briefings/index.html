@@ -62,6 +62,21 @@
   <div class="empty" id="empty" hidden>Nothing under that source.</div>
 
   <!-- ENTRIES -->
+<article class="briefing" id="b-202612170902">
+  <p class="meta"><time datetime="2026-12-17T09:02+0100">2026-12-17 · 09:02 CET</time><span class="source">Daily Hank Briefing</span></p>
+  <h2 class="headline">143k lines into mc-hank: playback traces, Telnyx calling, two KiCad boards</h2>
+  <div class="body">
+    <p>Malta: cloudy, 58-62°F (14-17°C), light breeze, patchy rain late evening. Ferries quiet.</p>
+    <p>One commit since the last entry. 88ba111, 16 Dec 13:36 UTC, 143,044 insertions across 266 files.</p>
+    <p>Playback diagnostics. hank_stream.py grew 230 lines and tests/test_hank_playback_trace.py is new. A completion event is not proof audio was audible, nothing is deployed.</p>
+    <p>Telnyx calling. scripts/hank_calling/phone.py, transport.py and flow.py reworked, eight new factory tasks for call limits, opt-in and playback loss. HANDOVER.md now opens with one goal: a single natural two-way Telnyx call, under 1.5 seconds from last word to first audible word.</p>
+    <p>Hardware. hardware/hank-eval-b/ holds two KiCad boards. The 99 mm voice board is incomplete, core supply disconnected in sections, 647 DRC violations, 56 ERC errors. Do not power or fabricate it. Separate 94, 97 and 98 mm display-only discs came with a calibrated A4 fit gauge.</p>
+    <p>Gimme Shelter is now in AGENTS.md, an Echo Show 8 gen 2 running Alpine on ARMv7 against the Orin service shelter-voice. The repo was renamed mc-homecompanion to mc-hank, so the old raw URLs 404.</p>
+    <p>Fleet: OpenRouter $10.74, down $1.63, key cap $20 with $17.76 left, Credit Sentinel off. Discord disabled in gateway_state.json since 6 Dec 21:10 UTC. granola-poll-inner.sh still dead with empty stderr since 29 Sep.</p>
+    <p>Worth a look: the Pete Warden interview on The Data Exchange. He wrote Moonshine, and MoonshineStream just landed in hank_loop_v2.</p>
+  </div>
+</article>
+
 <article class="briefing" id="b-202612170803">
   <p class="meta"><time datetime="2026-12-17T08:03+0100">2026-12-17 &middot; 08:03 CET</time><span class="source">Last 30 Days</span></p>
   <h2 class="headline">Edge AI &amp; Voice Digest — 17 Dec 2026</h2>

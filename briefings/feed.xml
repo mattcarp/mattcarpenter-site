@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>Mattie's Briefs</title><link>https://mattcarpenter.com/briefings/</link><description>Daily briefings, newest first.</description><language>en</language><lastBuildDate>Sun, 20 Dec 2026 09:15:11 +0000</lastBuildDate>
+<rss version="2.0"><channel><title>Mattie's Briefs</title><link>https://mattcarpenter.com/briefings/</link><description>Daily briefings, newest first.</description><language>en</language><lastBuildDate>Sun, 20 Dec 2026 09:31:35 +0000</lastBuildDate>
 <item><title>Daily Briefing — Sun 20 Dec 2026</title><link>https://mattcarpenter.com/briefings/#b-202612201015</link><guid isPermaLink="false">b-202612201015</guid><pubDate>Sun, 20 Dec 2026 10:15:00 +0100</pubDate><description><![CDATA[
     <p><em>Today: no collection. Tomorrow: organic (white bag).</em> Collection starts at 07:00. Check holiday changes at <a href="https://www.wastecollection.mt/">wastecollection.mt</a>.</p>
     <p><em>Ferry: Mġarr → Valletta 05:45 06:45 07:45 09:45 · Valletta → Mġarr 06:45 08:45 09:45 reduced service.</em> <a href="https://gozohighspeed.com/">Gozo Highspeed</a></p>
@@ -23,18 +23,18 @@
 </ul>
 
 <h3>Speech models</h3><ul class="items">
-<li><strong>BadRobots/Voxtral-Mini-4B-Realtime-2602-gguf</strong> 58 downloads, no licence tag · <a href="https://huggingface.co/BadRobots/Voxtral-Mini-4B-Realtime-2602-gguf">Hugging Face</a> · 2026-12-15</li>
-<li><strong>PyRin/nemotron-3.5-asr-streaming-0.6b-lid-v5-onnx</strong> 25 downloads, openmdw-1.1 · <a href="https://huggingface.co/PyRin/nemotron-3.5-asr-streaming-0.6b-lid-v5-onnx">Hugging Face</a> · 2026-12-15</li>
+<li><strong>BadRobots/Voxtral-Mini-4B-Realtime-2602-gguf</strong> 58 downloads, no licence tag · <a href="https://huggingface.co/BadRobots/Voxtral-Mini-4B-Realtime-2602-gguf">Hugging Face</a> · 2026-12-15<span class="why handoff">Handed off to MC Hank · No actionable evidence · Dropped</span><span class="why handoff">Handed off to MC Dictum · No actionable evidence · Dropped</span></li>
+<li><strong>PyRin/nemotron-3.5-asr-streaming-0.6b-lid-v5-onnx</strong> 25 downloads, openmdw-1.1 · <a href="https://huggingface.co/PyRin/nemotron-3.5-asr-streaming-0.6b-lid-v5-onnx">Hugging Face</a> · 2026-12-15<span class="why handoff">Handed off to MC Hank · No direct project fit · Dropped</span><span class="why handoff">Handed off to MC Dictum · No direct project fit · Dropped</span></li>
 </ul>
 <h3>Speech tools</h3><ul class="items">
-<li><strong>egotv/open-cascade</strong> Open-source speech to speech, fully local, alternative to GPT-Live. One command runs the whole call on your Mac or GPU. · <a href="https://github.com/egotv/open-cascade">GitHub</a> · 2026-12-01</li>
-<li><strong>kaisye/vietnote-asr</strong> VietNote ASR – Nhận dạng giọng nói tiếng Việt pha tiếng Anh (Vietnamese speech recognition, speech-to-text), streaming trên CPU. Zipformer 78M, ITN, dấu câu, fi · <a href="https://github.com/kaisye/vietnote-asr">GitHub</a> · 2026-11-23</li>
+<li><strong>egotv/open-cascade</strong> Open-source speech to speech, fully local, alternative to GPT-Live. One command runs the whole call on your Mac or GPU. · <a href="https://github.com/egotv/open-cascade">GitHub</a> · 2026-12-01<span class="why handoff">Handed off to MC Hank · Compare offline speech quality and latency · Awaiting your approval</span></li>
+<li><strong>kaisye/vietnote-asr</strong> VietNote ASR – Nhận dạng giọng nói tiếng Việt pha tiếng Anh (Vietnamese speech recognition, speech-to-text), streaming trên CPU. Zipformer 78M, ITN, dấu câu, fi · <a href="https://github.com/kaisye/vietnote-asr">GitHub</a> · 2026-11-23<span class="why handoff">Handed off to MC Hank · Compare offline speech quality and latency · Awaiting your approval</span><span class="why handoff">Handed off to MC Dictum · No direct project fit · Dropped</span></li>
 </ul>
 <h3>Malta</h3><ul class="items">
-<li><strong>Malta assumes 5+5 Dialogue presidency on research and higher education</strong>  · <a href="https://news.google.com/rss/articles/CBMingFBVV95cUxPTUl0N3VjUzRSVmpEWVY4UVBGbG53U3pLY2pfLU1fNEpHSkl6QUhmcmVERVVBU3RsS1AzbmZnOHNuQXJ1b1JRR2V1eWRhY3NoU05PeloxQnF5eEc0MHk0a0RHMGhtVUFUV3o5a1BZNERUNWZUOXFIVWYxUUJ5ZVRnS3VRaVBTSm9xMF8wZkEwbDEzX1E2SkZFUFZOYlFBQQ?oc=5">TVMnews.mt</a> · 2026-12-19</li>
+<li><strong>Malta assumes 5+5 Dialogue presidency on research and higher education</strong>  · <a href="https://news.google.com/rss/articles/CBMingFBVV95cUxPTUl0N3VjUzRSVmpEWVY4UVBGbG53U3pLY2pfLU1fNEpHSkl6QUhmcmVERVVBU3RsS1AzbmZnOHNuQXJ1b1JRR2V1eWRhY3NoU05PeloxQnF5eEc0MHk0a0RHMGhtVUFUV3o5a1BZNERUNWZUOXFIVWYxUUJ5ZVRnS3VRaVBTSm9xMF8wZkEwbDEzX1E2SkZFUFZOYlFBQQ?oc=5">TVMnews.mt</a> · 2026-12-19<span class="why handoff">Handed off to MC World View · No actionable evidence · Dropped</span></li>
 </ul>
 <h3>X via search</h3><ul class="items">
-<li><strong>14 developments in Voice AI this week: - Vapi launched Sapien - Soniox introduced Omnio - Mistral released Voxtral 3.1 - Inworld released Realtime STT-1.5 - Fish Audio launched Realtime1-Mini - Meta introduced Muse Realtime Voice - Deepgram updated F</strong>  · <a href="https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBmQi1OcTEwU2NuMXh6MVlRQmlUTUxMMzB2WGxkS1lkZzZWcmZfbHBvVFpjNjVXM1FzN2N6bnNyVV9rdWxxcHptNVZZSVFQLUU3VWV6N3FIcnJHeURHNWlZNFF0OV9KQVk?oc=5">X</a> · 2026-12-19</li>
+<li><strong>14 developments in Voice AI this week: - Vapi launched Sapien - Soniox introduced Omnio - Mistral released Voxtral 3.1 - Inworld released Realtime STT-1.5 - Fish Audio launched Realtime1-Mini - Meta introduced Muse Realtime Voice - Deepgram updated F</strong>  · <a href="https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBmQi1OcTEwU2NuMXh6MVlRQmlUTUxMMzB2WGxkS1lkZzZWcmZfbHBvVFpjNjVXM1FzN2N6bnNyVV9rdWxxcHptNVZZSVFQLUU3VWV6N3FIcnJHeURHNWlZNFF0OV9KQVk?oc=5">X</a> · 2026-12-19<span class="why handoff">Handed off to MC Hank · No direct project fit · Dropped</span><span class="why handoff">Handed off to MC Dictum · No direct project fit · Dropped</span></li>
 </ul>
 <p class="why">Sources: Ferry Gozo: 4 · Ferry Valletta: 4 · GitHub: 8 · Hacker News: 6 · Hugging Face: 12 · News / Edge AI: 6 · News / Hank and voice AI: 6 · News / Malta: 60 · News / Maltese speech: 0 · News / Reddit via search: 0 · News / X via search: 13 · RTL-SDR: 8 · Vuċi: 0</p>
   ]]></description></item>

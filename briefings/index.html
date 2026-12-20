@@ -62,6 +62,23 @@
   <div class="empty" id="empty" hidden>Nothing under that source.</div>
 
   <!-- ENTRIES -->
+
+<article class="briefing" id="b-202612200804">
+  <p class="meta"><time datetime="2026-12-20T08:04+0100">2026-12-20 &middot; 08:04 CET</time><span class="source">Last 30 Days</span></p>
+  <h2 class="headline">Edge AI &amp; Voice Digest &mdash; 20 Dec 2026</h2>
+  <div class="body">
+    <p><strong>NVIDIA's 4&nbsp;GB Nemotron 3.5 Bolt is the board-level headline, but tool-calling is still the rough edge.</strong> The small open model is pitched for local assistants and runs alongside Cosmos 3 Edge on an 8&nbsp;GB Orin Nano, yet the first community hands-on reports it nailing tool calls only about 10% of the time &mdash; the exact plumbing a local voice assistant depends on. <a href="https://www.reddit.com/r/JetsonNano/comments/1yf7s6w/problem_with_tool_calling_orin_nano_nemetron_35/">r/JetsonNano</a> &middot; <a href="https://x.com/NVIDIAAI/status/2113657112408785153">@NVIDIAAI</a></p>
+    <p><strong>&pi;0.5 now fits on an 8&nbsp;GB Orin Nano Super.</strong> A builder's write-up on squeezing Physical Intelligence's 3.3B vision-language-action policy onto the $250 board is a useful reality check on how much runs locally once the stock BF16 build stops fitting. <a href="https://www.reddit.com/r/JetsonNano/comments/1yc4t3j/i_got_%CF%8005_running_on_an_8_gb_jetson_heres_what/">r/JetsonNano</a></p>
+    <p><strong>The voice loop is drifting off the GPU.</strong> r/LocalLLaMA keeps converging on the same shape &mdash; Silero VAD, Parakeet STT and a small TTS on CPU while the GPU runs the LLM &mdash; and on-device TTS keeps shrinking: Gradium's open Phonon is a sub-50M-parameter suite under Apache&nbsp;2.0, and Reverb TTS clones a voice from a few seconds of audio. <a href="https://www.reddit.com/r/LocalLLaMA/comments/1u2mu9i/i_wired_a_fully_offline_voice_loop_to_ollama_lm">r/LocalLLaMA</a> &middot; <a href="https://x.com/gradium">@gradium</a> &middot; <a href="https://x.com/HuggingModels/status/2123794501340893286">Reverb TTS</a></p>
+    <p><strong>The original Jetson Nano got a current OS, by hand.</strong> Someone ported NVIDIA's JetPack&nbsp;5 kernel to the 2019 board and now runs Ubuntu&nbsp;26.04 with CUDA&nbsp;12.6 and TensorRT on it &mdash; 46 upvotes and 19 comments of pure edge-hardware enthusiasm. <a href="https://www.reddit.com/r/JetsonNano/comments/1y6f77r/ubuntu_2604_with_cuda_126_and_tensorrt_on_the/">r/JetsonNano</a></p>
+    <p><strong>Nearly one in three Maltese firms now use AI.</strong> NSO's annual ICT survey puts e-commerce turnover at &euro;5.95&nbsp;billion, up 22.7%, as AI adoption accelerates past the EU average. <a href="https://www.maltabusinessjournal.com/articles/malta-ai-adoption-surges-e-commerce-turnover-2026">Malta Business Journal</a></p>
+    <p><strong>Malta is building a &euro;9&nbsp;million digital twin.</strong> The University of Malta's InMotion project, launched 4&nbsp;Dec and funded through the Recovery and Resilience Plan, will model every street and building on the islands for research and public administration. <a href="https://timesofmalta.com/article/9m-ai-project-create-digital-replica-maltese-islands.1138132">Times of Malta</a></p>
+    <p><strong>Malta's AI push is going institutional.</strong> The Malta Employers' Association and the MDIA signed a three-year cooperation deal, ThinkPeople Nexus signed an MoU with Microsoft Malta, and MITA published its 2027&ndash;2029 strategy &mdash; with 48,000 registered for the AI-for-all course ahead of TechXpo&nbsp;2026. <a href="https://tvmnews.mt/en/news/mea-and-mdia-join-forces-to-strengthen-artificial-intelligence-cooperation">TVMnews</a> &middot; <a href="https://www.independent.com.mt/articles/2026-12-12/business-news/ThinkPeople-Nexus-and-Microsoft-Malta-sign-MoU-to-support-Malta-s-AI-ambitions-6736295441">Malta Independent</a></p>
+    <p><strong>Malta's gaming regulator moved first on AI rules.</strong> The MGA opened consultation on a voluntary AI Gaming Charter &mdash; sector-specific guidance on ethical, transparent use of AI across gaming operations. <a href="https://focusgn.com/malta-gaming-regulator-launches-consultation-on-ai-gaming-charter">Focus Gaming News</a></p>
+    <p class="why">Sources: Reddit (Arctic Shift) &middot; X via search &middot; Hacker News &middot; GitHub &middot; Perplexity Sonar &middot; web</p>
+  </div>
+</article>
+
 <article class="briefing" id="b-202612191015">
   <p class="meta"><time datetime="2026-12-19T10:15+0100">2026-12-19 &middot; 10:15 CET</time><span class="source">MC Briefings</span></p>
   <h2 class="headline">Daily Briefing &mdash; Sat 19 Dec 2026</h2>

@@ -1,5 +1,51 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>Mattie's Briefs</title><link>https://mattcarpenter.com/briefings/</link><description>Daily briefings, newest first.</description><language>en</language><lastBuildDate>Fri, 01 Jan 2027 09:32:16 +0000</lastBuildDate>
+<rss version="2.0"><channel><title>Mattie's Briefs</title><link>https://mattcarpenter.com/briefings/</link><description>Daily briefings, newest first.</description><language>en</language><lastBuildDate>Sat, 02 Jan 2027 09:15:15 +0000</lastBuildDate>
+<item><title>Daily Briefing — Sat 02 Jan 2027</title><link>https://mattcarpenter.com/briefings/#b-202701021015</link><guid isPermaLink="false">b-202701021015</guid><pubDate>Sat, 02 Jan 2027 10:15:00 +0100</pubDate><description><![CDATA[
+    <p><em>Today: mixed (black bag). Tomorrow: no collection.</em> Collection starts at 07:00. Check holiday changes at <a href="https://www.wastecollection.mt/">wastecollection.mt</a>.</p>
+    <p><em>Ferry: Mġarr → Valletta 05:45 06:45 07:45 09:45 · Valletta → Mġarr 06:45 08:45 09:45 (under 50 seats) reduced service.</em> <a href="https://gozohighspeed.com/">Gozo Highspeed</a></p>
+<h3>Yesterday&rsquo;s verdicts</h3>
+<ul class="verdicts">
+<li><strong>MC Hank kept</strong> <a href="https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA3WmNaeHdRT0N4eW9yU3FPR3VBYjJ0MEpDc3o5NnBJLWF2cElzTmJMVDI2R3VzLWxvTElqYUt5TVlrVHBmWmVQbTFEaUppaG1penduNGhhQm4xYWhmczhmWkI5T1lXc1E?oc=5">TinyASR vs Voxtral 3.1: On-Device 34 MB vs API at $0.24/Hr</a> &mdash; Compare offline speech quality and latency.</li>
+<li><strong>MC Dictum dropped</strong> <a href="https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA3WmNaeHdRT0N4eW9yU3FPR3VBYjJ0MEpDc3o5NnBJLWF2cElzTmJMVDI2R3VzLWxvTElqYUt5TVlrVHBmWmVQbTFEaUppaG1penduNGhhQm4xYWhmczhmWkI5T1lXc1E?oc=5">TinyASR vs Voxtral 3.1: On-Device 34 MB vs API at $0.24/Hr</a> &mdash; No direct project fit.</li>
+<li><strong>MC Hank dropped</strong> <a href="https://news.google.com/rss/articles/CBMic0FVX3lxTFBZNjk5MkpqZ3UyOFFNRU8xazJwb21rWHM3TmlyYWNoVnAzZll3TFFhZUVBaFowWWIxa0JrYWR3b0VOVVlEWTlLdWpQdUhxWDRwS1duVkY0NVUxb0lOU0ptYTc2ZW9MbU1BN01BczFOc1NTWUE?oc=5">Qwen-Audio-4-ASR vs Voxtral 3.1: 1.58% vs 1.96% WER</a> &mdash; No direct project fit.</li>
+<li><strong>MC Dictum dropped</strong> <a href="https://news.google.com/rss/articles/CBMic0FVX3lxTFBZNjk5MkpqZ3UyOFFNRU8xazJwb21rWHM3TmlyYWNoVnAzZll3TFFhZUVBaFowWWIxa0JrYWR3b0VOVVlEWTlLdWpQdUhxWDRwS1duVkY0NVUxb0lOU0ptYTc2ZW9MbU1BN01BczFOc1NTWUE?oc=5">Qwen-Audio-4-ASR vs Voxtral 3.1: 1.58% vs 1.96% WER</a> &mdash; No direct project fit.</li>
+<li><strong>MC Hank kept</strong> <a href="https://github.com/okej44130-a11y/Desktop-AI-Pet-PC">okej44130-a11y/Desktop-AI-Pet-PC</a> &mdash; Compare offline speech quality and latency.</li>
+<li><strong>MC Hank kept</strong> <a href="https://github.com/jarekmor/TinyASR_HomeAssistant">jarekmor/TinyASR_HomeAssistant</a> &mdash; Compare offline speech quality and latency.</li>
+<li><strong>MC CTO dropped</strong> <a href="https://news.google.com/rss/articles/CBMi5AFBVV95cUxNRjBYc1AzaWRtTDJKM0FhQU9tUHZTeGRlWVpoak1BVTdJdHF3NjNacERWbzRWV1dBUzRZcjhKSUpQMml1c2ZDcFJtdk5rOG41UmVIa0Z2SlVwczJpbmFDVFBBRl9HUXNIZzVhcUdrSi0xWV9NaHZ4OUhDbENraUJHM09yNUlyMUJfU2VLTmQyajRUTmdPYmdFUy02UG9McUNsWXVHcnB4RzE1Y1BvUzJyUk5tQVRITlBVWUV6Ujg1bGEyclEyVXFfQ2FOVnE2YjJNWXREOGRQWHFHdk5KelhNUzZYbDQ?oc=5">Vadzo Imaging Positions Armor-2020CRS-GMSL2 as a 20MP Agricultural...</a> &mdash; No direct project fit.</li>
+<li><strong>MC CTO dropped</strong> <a href="https://news.google.com/rss/articles/CBMijwFBVV95cUxPZW92dzNuSTdRaWUtNV9aQ3pJODFzekVPLVJiRGs4QVhSQldTeXlOeVJnV2NQc1JWN29TaHhYT090NFlzeEZfdFV6YWMwQ1ZBbWhLTXRIRy01UkNMTVZwS0JKaEJ4SmV3Y0hmTlF2MUJqMGZFZGgwbmgzSU50TGFFQTYwYmxTZ211ci1xZlFTaw?oc=5">Compact Malware Classifier Matches a Model Eight Times Larger</a> &mdash; No actionable evidence.</li>
+<li><strong>MC Wichita dropped</strong> <a href="https://www.rtl-sdr.com/rtlbridge-rtl-sdr-ipad-driver-now-available-on-the-app-store-with-v4l-support/">RTLBridge: RTL-SDR iPad Driver Now Available on the App Store with V4L...</a> &mdash; No direct project fit.</li>
+<li><strong>MC Wichita dropped</strong> <a href="https://www.rtl-sdr.com/esp32-c5-kismet-interface-feed-rtl-sdr-and-esp32-captures-into-kismet-from-an-android-phone/">ESP32-C5 Kismet Interface: Feed RTL-SDR and ESP32 Captures into Kismet...</a> &mdash; No actionable evidence.</li>
+<li><strong>MC Dictum dropped</strong> <a href="https://news.google.com/rss/articles/CBMiakFVX3lxTE5uUEg5Tmdoc2ZDelBUSk9yOF9sc1dobkpNUWx2bnBUaUNEeHZZLXJ0ZFVzYXJ1UEdTcWFnMGs3Z2tXNDdqLWpJNldpNDJtdzNHOWRlbHo1cU80emxJOGF6LUpVckZTUUN1Nnc?oc=5">Alibaba is now competing at the top of speech recognition too...</a> &mdash; No direct project fit.</li>
+<li><strong>MC Hank dropped</strong> <a href="https://news.google.com/rss/articles/CBMiakFVX3lxTE4ycmQyclg4ZWI4NEZ6cVZVeUZWSE5PazhvTTcwVUJZRVlNLVduMGNRVUtxU3B4TFppb2x0NDNqZ3pEZDJJT2kwVThtRC01c0RyQTdXY1VGT01MZklPM0JjU3lSTU5JSjFlZHc?oc=5">Alibaba is now dominating the TTS leaderboard Qwen-Audio-4-TTS takes...</a> &mdash; No direct project fit.</li>
+<li><strong>MC Dictum dropped</strong> <a href="https://news.google.com/rss/articles/CBMiakFVX3lxTE4ycmQyclg4ZWI4NEZ6cVZVeUZWSE5PazhvTTcwVUJZRVlNLVduMGNRVUtxU3B4TFppb2x0NDNqZ3pEZDJJT2kwVThtRC01c0RyQTdXY1VGT01MZklPM0JjU3lSTU5JSjFlZHc?oc=5">Alibaba is now dominating the TTS leaderboard Qwen-Audio-4-TTS takes...</a> &mdash; No direct project fit.</li>
+</ul>
+
+<h3>Hank and voice AI</h3><ul class="items">
+<li><strong>dkaraush/tinyasr: brings on-device speech recognition to phones, desktops and browsers</strong>  · <a href="https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNjdXSlZnUldFaFp2MG9MNG8wQS1LenJJUkxHVXVJVHNGb2VuMm1kWG5xTGI5aEhDTUpLMFZmZ1c2RklIeXpoMUhXMUpudnJEamRBV0ItQzU1c3pJZUJJNlNhSFl3SFdvR1A0MmZtNlZVMktpM1pacWJKVkJpQVJmNERqaW1RVXZuOUg3dFhtM0ZQM2pqVmlTVng5VkYycnZPSHF6VlR5eHdLZjIzZ0dCQTlYczFkWTMtZVlYc0FvZTBoQQ?oc=5">news.lavx.hu</a> · 2027-01-01</li>
+<li><strong>Qwen-Audio-4-ASR vs Voxtral 3.1: 1.58% vs 1.96% WER</strong>  · <a href="https://news.google.com/rss/articles/CBMic0FVX3lxTFBOVUE5Y2FzSWRBRk5KSVNydEw5SGJrMTVBWGNlUzFvSzdRZ2E5cTNXZkQzMVVkeERxYkwzSWZkSkJ2ZEVodTJYeWkxVmZNXzV2c2FfWGVPUExFT2NtNVZiVmJ3aFU1UExRNUxqZlJWeEUxSGM?oc=5">OrcaRouter</a> · 2026-12-31</li>
+</ul>
+<h3>Speech models</h3><ul class="items">
+<li><strong>jssaluja/sggs-asr-sravaani-v9-onnx</strong> 15 downloads, cc-by-nc-4.0 · <a href="https://huggingface.co/jssaluja/sggs-asr-sravaani-v9-onnx">Hugging Face</a> · 2026-12-30</li>
+</ul>
+<h3>Speech tools</h3><ul class="items">
+<li><strong>Evilenor/Dictagram</strong> Private, offline voice typing for Windows (speech to text) on Telegram&#x27;s open-source TinyASR. 73 languages, subtitles, pure Rust. · <a href="https://github.com/Evilenor/Dictagram">GitHub</a> · 2026-12-26</li>
+</ul>
+<h3>Edge AI</h3><ul class="items">
+<li><strong>Vadzo Imaging Positions Armor-2020CRS-GMSL2 as a 20MP Agricultural Vehicle Camera</strong>  · <a href="https://news.google.com/rss/articles/CBMi5AFBVV95cUxQX1B5cUE1RFg2bll3XzlmWHl0NVBkM0VWeEJyaS00VGJKeDZaSFVOTXh1anJldXZZUUNpekJvbzdkTWVlVjB2b2hmaGhoaWVUV1hsS0ZNTm1PUDVXN2stNGM4TzcwbEl0SzJCSk90TjRwM3pVRE1oRHI5ZTN3UU1mbld1bjl5WjR3UTdTV2ZuR0x6bmp4dmdtZ0FDbjRKcWdlYVZIV3ZjZ1RCd1FQWjVyOV9WVEdjcUNoZDQxZVE3Q3JpeUZvUEF3NkRnYVRMbFVjUkRFZU94cjdxSlJFVURzUEVUWS0?oc=5">ACCESS Newswire</a> · 2026-12-31</li>
+<li><strong>Industrial Perspectives: Realizing the Potential of Robotic Automation | Episode 2: Engineering Challenges and Platform Considerations</strong>  · <a href="https://news.google.com/rss/articles/CBMiqwJBVV95cUxNWXhpVlVKc011U0hNUnBBcHlUZGQ2NWZMWllyMjR1WE1uUDNuTlEtOXBQMW1HZXNlQ3VNak9aOE1lRnQ5TE9HQUdKcnQzTlh5Mk5YZGYtd0dVM3V0aFZhSzVpN2hBLU1NY2dHeVh4WEZMT2JuSi0wdjNKR01HczB0U0M0ajRwSXRjc055dDAtVHkzcTVnX0RWUmdyV1lRdXhJb1hVUVJ5Z2hXY3ZTNzhlQ1NMZl96UmRvYmJKbjRVNXNnajllQjJuWTNha25SYklxOVpnd1dCQXhGNmxjZ0lRdnpCU2MwcHpULUpocUZBUDk2NGZJUWhaR3gwZng2UklvQVdJeFBQQjNCNlFUY2dZdWpkZ0FNdVdzTmtvUEhIUko1YlVYR3ZEMFdIaw?oc=5">Embedded Computing Design</a> · 2026-12-28</li>
+</ul>
+<h3>Engineering</h3><ul class="items">
+<li><strong>I tested Telegram&#x27;s open-source 34 MB speech recognition model</strong> 5 points on Hacker News · <a href="https://www.theunwindai.com/p/telegram-tinyasr-vs-small-speech-models">Hacker News</a> · 2027-01-01</li>
+</ul>
+<h3>Radio</h3><ul class="items">
+<li><strong>NoModem: Running a Full LTE Stack on an ESP32-S3’s Wi-Fi Radio with No Modem Chip or SIM Card</strong> Radio hardware and software · <a href="https://www.rtl-sdr.com/nomodem-running-a-full-lte-stack-on-an-esp32-s3s-wi-fi-radio-with-no-modem-chip-or-sim-card/">RTL-SDR</a> · 2026-12-21</li>
+</ul>
+<h3>X via search</h3><ul class="items">
+<li><strong>MedVoxtral-Realtime-4B by @oktrained, built on @MistralAI&#x27;s Voxtral, Apache 2.0. it writes while people talk which medicine name does your dictation always get wrong? 👇 https://t.co/ErpredNxM6</strong>  · <a href="https://news.google.com/rss/articles/CBMiZEFVX3lxTFBwYVBoZFlIVWlvM0tSTWZ0OEh0N0JTQmw5MmRfdUo1Nkl2VWYwVnlXdDBnZGR2TW12LUhSdGswSmJ4R0pLWlVwQzAtWmcyUlhhY3d0YjUydXF5VXNibjY0N2JJNS0?oc=5">X</a> · 2026-12-30</li>
+<li><strong>Best year for open-source audio? &gt; asr: @cohere Transcribe 2.0, @TONGYI_SpeechAI Qwen3-ASR, @MistralAI Voxtral Realtime, @microsoft VibeVoice-ASR, @NVIDIAAI Nemotron 3.5 Transcribe &gt; tts: Qwen3-TTS, k2-fsa/OmniVoice (600+ langs), @FishAudi</strong>  · <a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE1IVEVwYk9MNEpVX1haQUNKT3RuMjFtWHVQUVRNa3RWcTQyVjZUQVJpbC1JUzRrb25VbGNiZkpfYVQtbjA2YmdwS3FrNi1FemJDbzJqamZuTWpWSDRCb1N2dQ?oc=5">X</a> · 2026-12-30</li>
+</ul>
+<p class="why">Sources: Ferry Gozo: 4 · Ferry Valletta: 4 · GitHub: 11 · Hacker News: 12 · Hugging Face: 1 · News / Edge AI: 7 · News / Hank and voice AI: 6 · News / Malta: 57 · News / Maltese speech: 0 · News / Reddit via search: 0 · News / X via search: 37 · RTL-SDR: 25 · Vuċi: 0</p>
+  ]]></description></item>
 <item><title>Daily Briefing — Fri 01 Jan 2027</title><link>https://mattcarpenter.com/briefings/#b-202701011015</link><guid isPermaLink="false">b-202701011015</guid><pubDate>Fri, 01 Jan 2027 10:15:00 +0100</pubDate><description><![CDATA[
     <p><em>Today: organic (white bag), plus glass. Tomorrow: mixed (black bag).</em> Collection starts at 07:00. Check holiday changes at <a href="https://www.wastecollection.mt/">wastecollection.mt</a>.</p>
     <p><em>Ferry: Mġarr → Valletta 05:45 06:45 07:45 09:45 · Valletta → Mġarr 06:45 08:45 09:45.</em> <a href="https://gozohighspeed.com/">Gozo Highspeed</a></p>
@@ -849,15 +895,5 @@
 <li><strong>Big win for on-device AI! 🔥 (audio → decision → action) Devs just open-sourced an audio decision model that only takes 43 MB on your device and turns speech directly into function calls. It&#x27;s 430x smaller than Voxtral Mini while being 5x more accurate, and ru</strong>  · <a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE5oMFlRbXJObFhnNmdYaTJpMW5BaE1MSjhIN0NaMkFmcmNDQUFrOW1JaUN1eWJZTGRzM3pOaW9qcjQwaTBqWjJuVU04MXFsc2I5clctYUMxZmFfOG5DTmRJVEo0TkJYZw?oc=5">X</a> · 2026-12-10<span class="why handoff">Handed off to MC Dictum · No direct project fit · Dropped</span></li>
 </ul>
 <p class="why">Sources: Ferry Gozo: 5 · Ferry Valletta: 4 · GitHub: 7 · Hacker News: 8 · Hugging Face: 8 · News / Edge AI: 8 · News / Hank and voice AI: 6 · News / Malta: 64 · News / Maltese speech: 0 · News / Reddit via search: 0 · News / X via search: 10 · RTL-SDR: 8 · Vuċi: 0</p>
-  ]]></description></item>
-<item><title>143k lines into mc-hank: playback traces, Telnyx calling, two KiCad boards</title><link>https://mattcarpenter.com/briefings/#b-202612170902</link><guid isPermaLink="false">b-202612170902</guid><pubDate>Thu, 17 Dec 2026 09:02:00 +0100</pubDate><description><![CDATA[
-    <p>Malta: cloudy, 58-62°F (14-17°C), light breeze, patchy rain late evening. Ferries quiet.</p>
-    <p>One commit since the last entry. 88ba111, 16 Dec 13:36 UTC, 143,044 insertions across 266 files.</p>
-    <p>Playback diagnostics. hank_stream.py grew 230 lines and tests/test_hank_playback_trace.py is new. A completion event is not proof audio was audible, nothing is deployed.</p>
-    <p>Telnyx calling. scripts/hank_calling/phone.py, transport.py and flow.py reworked, eight new factory tasks for call limits, opt-in and playback loss. HANDOVER.md now opens with one goal: a single natural two-way Telnyx call, under 1.5 seconds from last word to first audible word.</p>
-    <p>Hardware. hardware/hank-eval-b/ holds two KiCad boards. The 99 mm voice board is incomplete, core supply disconnected in sections, 647 DRC violations, 56 ERC errors. Do not power or fabricate it. Separate 94, 97 and 98 mm display-only discs came with a calibrated A4 fit gauge.</p>
-    <p>Gimme Shelter is now in AGENTS.md, an Echo Show 8 gen 2 running Alpine on ARMv7 against the Orin service shelter-voice. The repo was renamed mc-homecompanion to mc-hank, so the old raw URLs 404.</p>
-    <p>Fleet: OpenRouter $10.74, down $1.63, key cap $20 with $17.76 left, Credit Sentinel off. Discord disabled in gateway_state.json since 6 Dec 21:10 UTC. granola-poll-inner.sh still dead with empty stderr since 29 Sep.</p>
-    <p>Worth a look: the Pete Warden interview on The Data Exchange. He wrote Moonshine, and MoonshineStream just landed in hank_loop_v2.</p>
   ]]></description></item>
 </channel></rss>
